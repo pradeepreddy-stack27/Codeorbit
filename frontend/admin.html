@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📩 Contact Messages</h1>
+
+<div class="dashboard-cards">
+
+<div class="card">
+<h3>Total Messages</h3>
+<h1 id="totalMessages">0</h1>
+</div>
+
+<div class="card">
+<h3>Today's Messages</h3>
+<h1 id="todayMessages">0</h1>
+</div>
+
+</div>
+
+<div class="search-box">
+<input
+type="text"
+id="searchInput"
+placeholder="🔍 Search by name, email, phone...">
+</div>
+
+<table id="messagesTable">
+
+<thead>
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Message</th>
+<th>Date</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody id="tableBody"></tbody>
+
+</table>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>
