@@ -8,7 +8,6 @@
 <img width="1897" height="912" alt="Screenshot 2026-07-25 222131" src="https://github.com/user-attachments/assets/821aadd3-7eab-4bbf-b6fa-468f70c68d8f" />
 <img width="1897" height="903" alt="Screenshot 2026-07-25 222019" src="https://github.com/user-attachments/assets/acf585fb-52df-4790-ba33-035b46c541d9" />
 <img width="1896" height="910" alt="Screenshot 2026-07-25 221940" src="https://github.com/user-attachments/assets/6fd14f42-cb09-435a-b1c5-497ee6c7d841" />
-<img width="1896" height="910" alt="Screenshot 2026-07-25 221940" src="https://github.com/user-attachments/assets/8751b265-bc21-4367-ab5b-4eae7e36ecb5" />
 # 🚀 NextGen Solutions
 
 A modern Full Stack Landing Page developed during the **CodeOrbit Tech Full Stack Internship**.
